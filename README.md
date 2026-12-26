@@ -1,4 +1,4 @@
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 Download https://github.com/bee-san/VNDB-Character-Names-by-Bee/releases/tag/1.0.0
 
